@@ -1,0 +1,168 @@
+2026-01-19 18:17:15,418 | INFO | spotify_enrichment | Starting Spotify enrichment job
+2026-01-19 18:17:20,570 | INFO | spotify_enrichment | Finding data for 200 songs
+2026-01-19 18:17:20,570 | INFO | spotify_enrichment | Enriching: Yêu Là... (Invisible)
+2026-01-19 18:17:21,420 | INFO | spotify_enrichment | Short sleep 4.43s to avoid rate limit
+2026-01-19 18:17:25,854 | INFO | spotify_enrichment | Enriching: Kho Báu
+2026-01-19 18:17:26,569 | INFO | spotify_enrichment | Short sleep 4.55s to avoid rate limit
+2026-01-19 18:17:31,117 | INFO | spotify_enrichment | Enriching: Ba Kể Con Nghe x Dưới Ánh Đèn Sân Khấu
+2026-01-19 18:17:31,754 | INFO | spotify_enrichment | Short sleep 4.68s to avoid rate limit
+2026-01-19 18:17:36,441 | INFO | spotify_enrichment | Enriching: Kho Báu (with Rhymastic)
+2026-01-19 18:17:37,253 | INFO | spotify_enrichment | Short sleep 4.98s to avoid rate limit
+2026-01-19 18:17:42,241 | INFO | spotify_enrichment | Enriching: Kho Báu (with Tuimi)
+2026-01-19 18:17:43,007 | INFO | spotify_enrichment | Short sleep 4.73s to avoid rate limit
+2026-01-19 18:17:47,741 | INFO | spotify_enrichment | Enriching: Bye Bye Bye
+2026-01-19 18:17:48,337 | INFO | spotify_enrichment | Short sleep 2.65s to avoid rate limit
+2026-01-19 18:17:50,999 | INFO | spotify_enrichment | Enriching: Tell Me It's Not a Dream
+2026-01-19 18:17:51,899 | INFO | spotify_enrichment | Short sleep 3.90s to avoid rate limit
+2026-01-19 18:17:55,800 | INFO | spotify_enrichment | Enriching: nói em không tin
+2026-01-19 18:17:56,506 | INFO | spotify_enrichment | Short sleep 4.08s to avoid rate limit
+2026-01-19 18:18:00,590 | INFO | spotify_enrichment | Enriching: bao tiền một mớ bình yên?
+2026-01-19 18:18:01,387 | INFO | spotify_enrichment | Short sleep 2.47s to avoid rate limit
+2026-01-19 18:18:03,862 | INFO | spotify_enrichment | Enriching: Có Ai Ở Đây Không?
+2026-01-19 18:18:04,513 | INFO | spotify_enrichment | Short sleep 3.95s to avoid rate limit
+2026-01-19 18:18:08,465 | INFO | spotify_enrichment | Enriching: một đời
+2026-01-19 18:18:09,088 | INFO | spotify_enrichment | Short sleep 2.74s to avoid rate limit
+2026-01-19 18:18:11,843 | INFO | spotify_enrichment | Enriching: Ta Đã Vất Vả Rồi Mà
+2026-01-19 18:18:12,640 | INFO | spotify_enrichment | Short sleep 2.22s to avoid rate limit
+2026-01-19 18:18:14,859 | INFO | spotify_enrichment | Enriching: bình minh rơi đằng tây
+2026-01-19 18:18:15,672 | INFO | spotify_enrichment | Short sleep 2.48s to avoid rate limit
+2026-01-19 18:18:18,157 | INFO | spotify_enrichment | Enriching: có ai ở đây không? - Extended version
+2026-01-19 18:18:19,236 | INFO | spotify_enrichment | Short sleep 4.13s to avoid rate limit
+2026-01-19 18:18:23,368 | INFO | spotify_enrichment | Enriching: Liệu Giờ
+2026-01-19 18:18:24,103 | INFO | spotify_enrichment | Short sleep 4.34s to avoid rate limit
+2026-01-19 18:18:28,456 | INFO | spotify_enrichment | Enriching: Cưới Đi
+2026-01-19 18:18:29,041 | INFO | spotify_enrichment | Short sleep 4.44s to avoid rate limit
+2026-01-19 18:18:33,482 | INFO | spotify_enrichment | Enriching: BƯỚC ĐI/NÁN LẠI?
+2026-01-19 18:18:34,122 | INFO | spotify_enrichment | Short sleep 3.06s to avoid rate limit
+2026-01-19 18:18:37,183 | INFO | spotify_enrichment | Enriching: ở nhà một mình
+2026-01-19 18:18:37,838 | INFO | spotify_enrichment | Short sleep 4.39s to avoid rate limit
+2026-01-19 18:18:42,246 | INFO | spotify_enrichment | Enriching: ĐỢI (Prod. RIO)
+2026-01-19 18:18:42,817 | INFO | spotify_enrichment | Short sleep 4.26s to avoid rate limit
+2026-01-19 18:18:47,079 | INFO | spotify_enrichment | Enriching: Mê Cung Tình Yêu (prod. RIO)
+2026-01-19 18:18:47,806 | INFO | spotify_enrichment | Short sleep 4.04s to avoid rate limit
+2026-01-19 18:18:51,859 | INFO | spotify_enrichment | Enriching: ĐỢI (SPECIAL VERSION) [ft. WEAN]
+2026-01-19 18:18:52,581 | INFO | spotify_enrichment | Short sleep 4.27s to avoid rate limit
+2026-01-19 18:18:56,857 | INFO | spotify_enrichment | Enriching: คนแปลกหน้า(ที่รู้จักกันดี)
+2026-01-19 18:18:57,723 | INFO | spotify_enrichment | Short sleep 3.82s to avoid rate limit
+2026-01-19 18:19:01,557 | INFO | spotify_enrichment | Enriching: Em Còn Nhớ Anh Không? (Remake)
+2026-01-19 18:19:02,231 | INFO | spotify_enrichment | Short sleep 4.99s to avoid rate limit
+2026-01-19 18:19:07,220 | INFO | spotify_enrichment | Enriching: Em Về Tinh Khôi - 25th Làn Sóng Xanh
+2026-01-19 18:19:07,888 | INFO | spotify_enrichment | Short sleep 2.30s to avoid rate limit
+2026-01-19 18:19:10,187 | INFO | spotify_enrichment | Enriching: trời giấu trời mang đi
+2026-01-19 18:19:10,863 | INFO | spotify_enrichment | Short sleep 3.82s to avoid rate limit
+2026-01-19 18:19:14,688 | INFO | spotify_enrichment | Enriching: sao anh chưa về nhà
+2026-01-19 18:19:15,348 | INFO | spotify_enrichment | Short sleep 4.28s to avoid rate limit
+2026-01-19 18:19:19,635 | INFO | spotify_enrichment | Enriching: đen đá không đường
+2026-01-19 18:19:20,582 | INFO | spotify_enrichment | Short sleep 3.55s to avoid rate limit
+2026-01-19 18:19:24,145 | INFO | spotify_enrichment | Enriching: Shay nắnggg
+2026-01-19 18:19:24,768 | INFO | spotify_enrichment | Short sleep 3.25s to avoid rate limit
+2026-01-19 18:19:28,027 | INFO | spotify_enrichment | Enriching: từ thích thích thành thương thương
+2026-01-19 18:19:28,660 | INFO | spotify_enrichment | Short sleep 4.66s to avoid rate limit
+2026-01-19 18:19:33,324 | INFO | spotify_enrichment | Enriching: MỘNG YU
+2026-01-19 18:19:34,087 | INFO | spotify_enrichment | Short sleep 2.45s to avoid rate limit
+2026-01-19 18:19:36,543 | INFO | spotify_enrichment | Enriching: Em Bé
+2026-01-19 18:19:37,144 | INFO | spotify_enrichment | Short sleep 2.04s to avoid rate limit
+2026-01-19 18:19:39,184 | INFO | spotify_enrichment | Enriching: anh nhà ở đâu thế
+2026-01-19 18:19:39,887 | INFO | spotify_enrichment | Short sleep 4.84s to avoid rate limit
+2026-01-19 18:19:44,731 | INFO | spotify_enrichment | Enriching: 2000 câu hỏi vì sao
+2026-01-19 18:19:45,300 | INFO | spotify_enrichment | Short sleep 2.87s to avoid rate limit
+2026-01-19 18:19:48,180 | INFO | spotify_enrichment | Enriching: ex's hate me, Pt.2
+2026-01-19 18:19:48,775 | INFO | spotify_enrichment | Short sleep 2.35s to avoid rate limit
+2026-01-19 18:19:51,124 | INFO | spotify_enrichment | Enriching: nàng thơ… trời giấu trời mang đi
+2026-01-19 18:19:51,807 | INFO | spotify_enrichment | Short sleep 2.77s to avoid rate limit
+2026-01-19 18:19:54,582 | INFO | spotify_enrichment | Enriching: thay mọi cô gái yêu anh
+2026-01-19 18:19:55,684 | INFO | spotify_enrichment | Short sleep 3.48s to avoid rate limit
+2026-01-19 18:19:59,177 | INFO | spotify_enrichment | Enriching: Miền Mộng Mị
+2026-01-19 18:20:00,095 | INFO | spotify_enrichment | Short sleep 4.29s to avoid rate limit
+2026-01-19 18:20:04,388 | INFO | spotify_enrichment | Enriching: ANH BIẾT RỒI (feat. Rhyder, Jmi Ko)
+2026-01-19 18:20:05,004 | INFO | spotify_enrichment | Short sleep 4.90s to avoid rate limit
+2026-01-19 18:20:09,906 | INFO | spotify_enrichment | Enriching: Khát Vọng Là Người Việt (feat. Đức Phúc, Erik, Anh Tú Atus, Anh Tú, Phạm Đình Thái Ngân, Ali Hoàng Dương, Phạm Anh Duy, Captain, Quân A.P & Dương Domic)
+2026-01-19 18:20:10,522 | INFO | spotify_enrichment | Short sleep 2.17s to avoid rate limit
+2026-01-19 18:20:12,688 | INFO | spotify_enrichment | Enriching: NGÁO NGƠ (feat. HIEUTHUHAI, ERIK, Anh Tú Atus, JSOL & Orange)
+2026-01-19 18:20:13,253 | INFO | spotify_enrichment | Short sleep 2.16s to avoid rate limit
+2026-01-19 18:20:15,428 | INFO | spotify_enrichment | Enriching: ẢO ẢNH
+2026-01-19 18:20:16,175 | INFO | spotify_enrichment | Short sleep 2.64s to avoid rate limit
+2026-01-19 18:20:18,832 | INFO | spotify_enrichment | Enriching: I.C.O.N (feat. Isaac, HIEUTHUHAI, Đức Phúc, ERIK, Quân A.P, Quang Hùng MasterD, Lou Hoàng, Pháp Kiều, WEAN, Negav, Hải Đăng Doo, Gin Tuấn Kiệt, Ali Hoàng Dương, Nicky, Vũ Thịnh & Công Dương)
+2026-01-19 18:20:19,449 | INFO | spotify_enrichment | Short sleep 3.62s to avoid rate limit
+2026-01-19 18:20:23,080 | INFO | spotify_enrichment | Enriching: ANH TRAI NƯỚC VIỆT (feat. ERIK, Đức Phúc, Quân A.P, Jsol & Hùng Huỳnh)
+2026-01-19 18:20:23,816 | INFO | spotify_enrichment | Short sleep 2.79s to avoid rate limit
+2026-01-19 18:20:26,620 | INFO | spotify_enrichment | Enriching: HÀO QUANG (feat. RHYDER, Dương Domic & Pháp Kiều)
+2026-01-19 18:20:27,204 | INFO | spotify_enrichment | Short sleep 4.27s to avoid rate limit
+2026-01-19 18:20:31,476 | INFO | spotify_enrichment | Enriching: BẢNH (feat. Anh Tú Atus, Song Luân, RHYDER, HURRYKNG, Captain, Quang Trung, Dương Domic, Anh Tú, JSOL, Đỗ Phú Quí, Tage, Phạm Đình Thái Ngân, Phạm Anh Duy & Hùng Huỳnh)
+2026-01-19 18:20:32,307 | INFO | spotify_enrichment | Short sleep 4.13s to avoid rate limit
+2026-01-19 18:20:36,438 | INFO | spotify_enrichment | Enriching: LAVIU (feat. Wean, Hùng Huỳnh, Erik, HURRYKNG & Dương Domic)
+2026-01-19 18:20:37,082 | INFO | spotify_enrichment | Short sleep 2.71s to avoid rate limit
+2026-01-19 18:20:39,791 | INFO | spotify_enrichment | Enriching: SOS (feat. RHYDER, Captain, Quang Hùng MasterD, WEAN & Ali Hoàng Dương)
+2026-01-19 18:20:40,470 | INFO | spotify_enrichment | Short sleep 2.11s to avoid rate limit
+2026-01-19 18:20:42,588 | INFO | spotify_enrichment | Enriching: CHỜ ANH VỀ
+2026-01-19 18:20:43,176 | INFO | spotify_enrichment | Short sleep 2.33s to avoid rate limit
+2026-01-19 18:20:45,505 | INFO | spotify_enrichment | Enriching: CHÂN THÀNH (feat. RHYDER, Captain, Quang Hùng MasterD, WEAN & Ali Hoàng Dương)
+2026-01-19 18:20:46,292 | INFO | spotify_enrichment | Short sleep 4.67s to avoid rate limit
+2026-01-19 18:20:50,961 | INFO | spotify_enrichment | Enriching: TRÀN BỘ NHỚ (feat. Dương Domic)
+2026-01-19 18:20:51,635 | INFO | spotify_enrichment | Flushing 50 records to BigQuery
+2026-01-19 18:21:03,903 | WARNING | spotify_enrichment | Deep sleep 136s after batch to avoid IP ban
+2026-01-19 18:23:19,918 | INFO | spotify_enrichment | Enriching: MỜI ĐOÀN MÌNH LÊN SÀN
+2026-01-19 18:23:20,600 | INFO | spotify_enrichment | Short sleep 2.79s to avoid rate limit
+2026-01-19 18:23:23,387 | INFO | spotify_enrichment | Enriching: TO YOUR EX
+2026-01-19 18:23:24,160 | INFO | spotify_enrichment | Short sleep 2.85s to avoid rate limit
+2026-01-19 18:23:27,010 | INFO | spotify_enrichment | Enriching: TÌNH ĐẦU QUÁ CHÉN (feat. Quang Hùng MasterD, Negav, Pháp Kiều & Erik)
+2026-01-19 18:23:27,877 | INFO | spotify_enrichment | Short sleep 3.14s to avoid rate limit
+2026-01-19 18:23:31,026 | INFO | spotify_enrichment | Enriching: CỨ ĐỂ ANH TA RỜI ĐI (feat. Dương Domic, Quang Hùng MasterD, Lou Hoàng, Song Luân & Bảo Anh)
+2026-01-19 18:23:31,637 | INFO | spotify_enrichment | Short sleep 2.09s to avoid rate limit
+2026-01-19 18:23:33,724 | INFO | spotify_enrichment | Enriching: ĐỀU LÀ CỦA EM (feat. Dương Domic, Anh Tú Atus, Song Luân, Quang Trung & Anh Tú)
+2026-01-19 18:23:34,430 | INFO | spotify_enrichment | Short sleep 2.50s to avoid rate limit
+2026-01-19 18:23:36,944 | INFO | spotify_enrichment | Enriching: NO FAR, NO STAR (feat. Song Luân, RHYDER, HURRYKNG, Captain, Đỗ Phú Quí & Tage)
+2026-01-19 18:23:37,588 | INFO | spotify_enrichment | Short sleep 3.09s to avoid rate limit
+2026-01-19 18:23:40,680 | INFO | spotify_enrichment | Enriching: DẪU CÓ ĐẾN ĐÂU
+2026-01-19 18:23:41,346 | INFO | spotify_enrichment | Short sleep 4.88s to avoid rate limit
+2026-01-19 18:23:46,225 | INFO | spotify_enrichment | Enriching: SÓNG VỖ VỠ BỜ (feat. Anh Tú, JSOL, ERIK, Dương Domic & Phạm Anh Duy)
+2026-01-19 18:23:46,813 | INFO | spotify_enrichment | Short sleep 2.57s to avoid rate limit
+2026-01-19 18:23:49,380 | INFO | spotify_enrichment | Enriching: SAU ĐÊM NAY (feat. ERIK, Đức Phúc, Quân A.P, Jsol & Hùng Huỳnh)
+2026-01-19 18:23:49,939 | INFO | spotify_enrichment | Short sleep 2.45s to avoid rate limit
+2026-01-19 18:23:52,404 | INFO | spotify_enrichment | Enriching: LOVE SAND (feat. HIEUTHUHAI, JSOL, Ali Hoàng Dương & Vũ Thịnh)
+2026-01-19 18:23:53,020 | INFO | spotify_enrichment | Short sleep 3.14s to avoid rate limit
+2026-01-19 18:23:56,158 | INFO | spotify_enrichment | Enriching: KHIÊU VŨ DƯỚI TRĂNG (feat. ERIK)
+2026-01-19 18:23:56,794 | INFO | spotify_enrichment | Short sleep 2.88s to avoid rate limit
+2026-01-19 18:23:59,680 | INFO | spotify_enrichment | Enriching: QUAY ĐI QUAY LẠI (feat. HIEUTHUHAI)
+2026-01-19 18:24:00,255 | INFO | spotify_enrichment | Short sleep 4.11s to avoid rate limit
+2026-01-19 18:24:04,370 | INFO | spotify_enrichment | Enriching: SAO HẠNG A (feat. HIEUTHUHAI, Dương Domic, Song Luân, Jsol & Trần Đăng Dương)
+2026-01-19 18:24:05,030 | INFO | spotify_enrichment | Short sleep 2.51s to avoid rate limit
+2026-01-19 18:24:07,542 | INFO | spotify_enrichment | Enriching: REGRET (feat. Quân A.P, Pháp Kiều, Quang Trung, Ali Hoàng Dương & Lâm Bảo Ngọc)
+2026-01-19 18:24:08,183 | INFO | spotify_enrichment | Short sleep 3.59s to avoid rate limit
+2026-01-19 18:24:11,779 | INFO | spotify_enrichment | Enriching: KIM PHÚT, KIM GIỜ (feat. HURRYKNG, HIEUTHUHAI, Negav, Pháp Kiều & Isaac)
+2026-01-19 18:24:12,537 | INFO | spotify_enrichment | Short sleep 3.31s to avoid rate limit
+2026-01-19 18:24:15,850 | INFO | spotify_enrichment | Enriching: THI SĨ (feat. Đức Phúc, ERIK, Phạm Anh Duy & Tage)
+2026-01-19 18:24:16,523 | INFO | spotify_enrichment | Short sleep 2.54s to avoid rate limit
+2026-01-19 18:24:19,072 | INFO | spotify_enrichment | Enriching: NỠ LÒNG ĐỒNG Ý
+2026-01-19 18:24:19,849 | INFO | spotify_enrichment | Short sleep 2.43s to avoid rate limit
+2026-01-19 18:24:22,282 | INFO | spotify_enrichment | Enriching: LÂU KHÔNG GẶP (feat. Song Luân & Tage)
+2026-01-19 18:24:22,873 | INFO | spotify_enrichment | Short sleep 2.52s to avoid rate limit
+2026-01-19 18:24:25,391 | INFO | spotify_enrichment | Enriching: ĐỘC NHẤT VÔ NHỊ
+2026-01-19 18:24:26,106 | INFO | spotify_enrichment | Short sleep 4.29s to avoid rate limit
+2026-01-19 18:24:30,406 | INFO | spotify_enrichment | Enriching: CATCH ME IF YOU CAN (feat. Quang Hùng MasterD, Negav, Công Dương & Nicky)
+2026-01-19 18:24:31,090 | INFO | spotify_enrichment | Short sleep 2.52s to avoid rate limit
+2026-01-19 18:24:33,610 | INFO | spotify_enrichment | Enriching: TRÓI EM LẠI (feat. Quang Hùng MasterD)
+2026-01-19 18:24:34,218 | INFO | spotify_enrichment | Short sleep 3.53s to avoid rate limit
+2026-01-19 18:24:37,763 | INFO | spotify_enrichment | Enriching: NGƯỜI NHƯ ANH XỨNG ĐÁNG CÔ ĐƠN
+2026-01-19 18:24:38,340 | INFO | spotify_enrichment | Short sleep 3.42s to avoid rate limit
+2026-01-19 18:24:41,762 | INFO | spotify_enrichment | Enriching: YOU (feat. Song Luân, Anh Tú Atus, Captain & Quang Trung)
+2026-01-19 18:24:42,316 | INFO | spotify_enrichment | Short sleep 3.67s to avoid rate limit
+2026-01-19 18:24:45,997 | INFO | spotify_enrichment | Enriching: Karma Side
+2026-01-19 18:24:46,677 | INFO | spotify_enrichment | Short sleep 4.32s to avoid rate limit
+2026-01-19 18:24:50,999 | INFO | spotify_enrichment | Enriching: Mirabella
+2026-01-19 18:24:51,652 | INFO | spotify_enrichment | Short sleep 3.15s to avoid rate limit
+2026-01-19 18:24:54,802 | INFO | spotify_enrichment | Enriching: Stolen Glances
+2026-01-19 18:24:55,285 | WARNING | spotify_enrichment | Not found: Stolen Glances
+2026-01-19 18:24:55,285 | INFO | spotify_enrichment | Short sleep 2.35s to avoid rate limit
+2026-01-19 18:24:57,635 | INFO | spotify_enrichment | Enriching: Behet Ghol Midam
+2026-01-19 18:24:58,300 | INFO | spotify_enrichment | Short sleep 4.96s to avoid rate limit
+2026-01-19 18:25:03,266 | INFO | spotify_enrichment | Enriching: Skylight
+2026-01-19 18:25:03,877 | INFO | spotify_enrichment | Short sleep 3.84s to avoid rate limit
+2026-01-19 18:25:07,715 | INFO | spotify_enrichment | Enriching: Windswept
+2026-01-19 18:25:08,449 | INFO | spotify_enrichment | Short sleep 3.73s to avoid rate limit
+2026-01-19 18:25:12,182 | INFO | spotify_enrichment | Enriching: Moments
+2026-01-19 18:25:12,585 | ERROR | spotify_enrichment | Spotify rate limit too long: retry after 70237s
+2026-01-19 18:25:12,596 | WARNING | spotify_enrichment | Rate limit too long. Flushing buffer and stopping job
+2026-01-19 18:25:12,596 | INFO | spotify_enrichment | Flushing 28 records to BigQuery
+2026-01-19 18:25:17,135 | ERROR | spotify_enrichment | Job stopped due to critical error: Spotify rate limit too long: retry after 70237s
+2026-01-19 18:25:17,135 | WARNING | spotify_enrichment | Partial data has been saved to BigQuery

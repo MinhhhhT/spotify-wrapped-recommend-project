@@ -1,0 +1,6 @@
+2026-01-19 16:57:40,847 | INFO | spotify_enrichment | Starting Spotify enrichment job
+2026-01-19 16:57:46,783 | INFO | spotify_enrichment | Finding data for 200 songs
+2026-01-19 16:57:46,783 | INFO | spotify_enrichment | Enriching: kho báu (with rhymastic)
+2026-01-19 16:57:47,332 | ERROR | spotify_enrichment | Failed kho báu (with rhymastic): Spotify token expired
+2026-01-19 16:57:47,361 | ERROR | spotify_enrichment | Job stopped due to critical error: 'Logger' object has no attribute 'waring'
+2026-01-19 16:57:47,361 | WARNING | spotify_enrichment | Partial data has been saved to BigQuery
